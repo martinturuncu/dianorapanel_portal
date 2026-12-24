@@ -34,5 +34,11 @@ return [
             'url'      => 'https://sertifika.dianorapanel.com',
             'ikon'     => 'fa-solid fa-certificate',
         ],
+        [
+            'ad'       => 'Fatura Listesi',
+            'aciklama' => 'Siparişlerin fatura listesi',
+            'url'      => 'https://siparis.dianorapanel.com/fatura-listesi',
+            'ikon'     => 'fa-solid fa-receipt',
+        ],
     ],
 ];
